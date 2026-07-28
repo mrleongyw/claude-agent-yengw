@@ -33,6 +33,8 @@ Do not commit unless the user requests a commit.
 
 ## Used by
 
-- `learn-knowledge` → `prompts/learn-knowledge/05-task-completion-gate.md`
+- `learn-knowledge` → `prompts/learn-knowledge/06-task-completion-gate.md`
+- `build-skill` → `prompts/build-skill/09-task-completion-gate.md`
+- `train-skill` → `prompts/train-skill/10-task-completion-gate.md`
 
 Copy or reference this file when adding completion gates to other workflows (see `agent/define-workflows/workflow.md`).

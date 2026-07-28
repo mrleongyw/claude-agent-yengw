@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "work-agent": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [
+        "scripts/run-work-agent-mcp.sh"
+      ],
+      "env": {}
+    }
+  }
+}
