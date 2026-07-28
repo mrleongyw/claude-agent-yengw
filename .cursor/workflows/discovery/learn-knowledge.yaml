@@ -2,9 +2,10 @@ id: learn-knowledge
 version: 1
 title: Learn Knowledge
 description: >
-  Interactive workflow — clarify topic, research with research-ops (including user chat),
-  summarize and confirm with the user, revise until yes, store via knowledge-ops to ./knowledge/,
-  then continuous-learning gate (ask to mark done, samectx sync, retrospective).
+  Interactive workflow — clarify topic, research with research-ops (including user chat and
+  attachments), summarize and confirm with the user, revise until yes, store via knowledge-ops
+  to ./knowledge/, explain how to retrieve it later, then continuous-learning gate
+  (ask to mark done, samectx sync, retrospective).
 interactive: true
 inputs:
   - name: topic
@@ -29,9 +30,12 @@ steps:
   - id: store-instructions
     type: prompt
     template: prompts/learn-knowledge/04-store.md
+  - id: explain-retrieval
+    type: prompt
+    template: prompts/learn-knowledge/05-retrieve.md
   - id: task-completion-gate
     type: prompt
-    template: prompts/learn-knowledge/05-task-completion-gate.md
+    template: prompts/learn-knowledge/06-task-completion-gate.md
   - id: samectx-sync
     type: skill
     ref: samectx

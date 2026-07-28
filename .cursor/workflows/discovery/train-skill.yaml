@@ -1,0 +1,53 @@
+id: train-skill
+version: 1
+title: Train Skill
+description: >
+  Interactive workflow — pick an existing skill (browse or by name) or start a new one; gather
+  situation, role, knowledge, behavior, and rules via AskQuestion (pre-filled from the current
+  skill when editing); compose a skill brief; create or update SKILL.md with skill-creator;
+  draft under agent/define-skills and deploy to IDE skills.
+interactive: true
+inputs:
+  - name: skill_hint
+    type: string
+    required: false
+steps:
+  - id: select-or-create-skill
+    type: prompt
+    template: prompts/train-skill/01-select-or-create-skill.md
+  - id: gather-context
+    type: prompt
+    template: prompts/train-skill/02-gather-context.md
+  - id: gather-role
+    type: prompt
+    template: prompts/train-skill/03-gather-role.md
+  - id: gather-knowledge
+    type: prompt
+    template: prompts/train-skill/04-gather-knowledge.md
+  - id: gather-behavior
+    type: prompt
+    template: prompts/train-skill/05-gather-behavior.md
+  - id: gather-rules
+    type: prompt
+    template: prompts/train-skill/06-gather-rules.md
+  - id: compose-skill-brief
+    type: prompt
+    template: prompts/train-skill/07-compose-skill-brief.md
+  - id: prepare-skill-creator
+    type: prompt
+    template: prompts/train-skill/08-prepare-skill-creator.md
+  - id: create-or-update-skill
+    type: skill
+    ref: skill-creator
+  - id: deploy-skill
+    type: prompt
+    template: prompts/train-skill/09-deploy-skill.md
+  - id: task-completion-gate
+    type: prompt
+    template: prompts/train-skill/10-task-completion-gate.md
+  - id: samectx-sync
+    type: skill
+    ref: samectx
+  - id: retrospective
+    type: skill
+    ref: retrospective

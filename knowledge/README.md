@@ -26,3 +26,4 @@ Architecture decisions live in [`../adr/`](../adr/) (not under `knowledge/`).
 | Doc | Topic | Updated |
 | --- | --- | --- |
 | [ops/continuous-learning-gate.md](ops/continuous-learning-gate.md) | When samectx/retrospective run; workflow vs rule | 2026-07-27 |
+| [ops/workflow-drafts-drift-from-production.md](ops/workflow-drafts-drift-from-production.md) | Referenced-but-missing draft docs and ADRs; verify before trusting a citation | 2026-07-28 |
